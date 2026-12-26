@@ -1,0 +1,47 @@
+# --- ESP-IDF ---
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+dependencies.lock
+.cache/
+compile_commands.json
+.clangd
+*.pyc
+__pycache__/
+
+# --- KiCad ---
+# Pliki tymczasowe i kopie zapasowe
+*.000
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+*-cache*
+*-bak
+*-bak*
+*~
+~*.lck
+*.lck
+\#auto_saved_files\#
+_autosave-*
+*.tmp
+*-save.pro
+*-save.kicad_pcb
+fp-info-cache
+.history/
+
+# Ustawienia lokalne użytkownika
+*.kicad_prl
+
+# Netlisty i eksporty z autoroutera
+*.net
+*.dsn
+*.ses
+
+# --- Edytory / system ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
